@@ -10,36 +10,36 @@ export const site = {
 export const services = [
   {
     key: 'web',
-    id: { title: 'Website', text: 'Website yang cepat, rapi, dan mudah ditemukan di Google, untuk bisnis, organisasi, atau pribadi.' },
-    en: { title: 'Website', text: 'Fast, clean websites that are easy to find on Google, for businesses, organisations, or individuals.' },
+    id: { title: 'Website', text: 'Website cepat dan rapi yang mudah ditemukan di Google.' },
+    en: { title: 'Website', text: 'Fast, clean websites that are easy to find on Google.' },
   },
   {
     key: 'webapp',
-    id: { title: 'Aplikasi Web', text: 'Aplikasi khusus untuk kebutuhan Anda, seperti dashboard, booking, atau katalog.' },
-    en: { title: 'Web Apps', text: 'Custom apps for your needs, such as dashboards, bookings, or catalogues.' },
+    id: { title: 'Aplikasi Web', text: 'Dashboard, booking, katalog, dan lainnya.' },
+    en: { title: 'Web Apps', text: 'Dashboards, bookings, catalogues, and more.' },
   },
   {
     key: 'mobile',
-    id: { title: 'Aplikasi Mobile', text: 'Aplikasi untuk Android dan iPhone, dari aplikasi lapangan sampai aplikasi untuk pelanggan Anda.' },
-    en: { title: 'Mobile Apps', text: 'Apps for Android and iPhone, from field apps to apps for your customers.' },
+    id: { title: 'Aplikasi Mobile', text: 'Aplikasi untuk Android dan iPhone.' },
+    en: { title: 'Mobile Apps', text: 'Apps for Android and iPhone.' },
   },
   {
     key: 'internal',
-    id: { title: 'Sistem Internal', text: 'Gantikan spreadsheet dan catatan manual dengan sistem yang rapi dan aman.' },
-    en: { title: 'Internal Systems', text: 'Replace spreadsheets and manual notes with a tidy, secure system.' },
+    id: { title: 'Sistem Internal', text: 'Ganti spreadsheet dan catatan manual dengan sistem yang rapi.' },
+    en: { title: 'Internal Systems', text: 'Replace spreadsheets and manual notes with a tidy system.' },
   },
   {
     key: 'other',
-    id: { title: 'Software Lainnya', text: 'Punya kebutuhan lain? Ceritakan, kami buatkan software yang sesuai.' },
-    en: { title: 'Other Software', text: 'Something else in mind? Tell us and we will build software that fits.' },
+    id: { title: 'Software Lainnya', text: 'Punya kebutuhan lain? Ceritakan ke kami.' },
+    en: { title: 'Other Software', text: 'Something else in mind? Tell us.' },
   },
 ]
 
 export const steps = [
-  { id: { title: 'Diskusi', text: 'Kami dengar masalah dan target bisnis Anda.' }, en: { title: 'Discuss', text: 'We listen to your problem and business goals.' } },
-  { id: { title: 'Rancang', text: 'Kami buat rencana, tampilan, dan harga yang jelas.' }, en: { title: 'Design', text: 'We prepare a clear plan, design, and price.' } },
-  { id: { title: 'Bangun', text: 'Anda bisa lihat progres secara berkala.' }, en: { title: 'Build', text: 'You can see progress at regular points.' } },
-  { id: { title: 'Rilis', text: 'Kami luncurkan dan tetap bantu setelahnya.' }, en: { title: 'Launch', text: 'We go live and keep helping afterwards.' } },
+  { id: { title: 'Diskusi', text: 'Kami dengar kebutuhan Anda.' }, en: { title: 'Discuss', text: 'We listen to what you need.' } },
+  { id: { title: 'Rancang', text: 'Kami buat rencana dan harga yang jelas.' }, en: { title: 'Design', text: 'We prepare a clear plan and price.' } },
+  { id: { title: 'Bangun', text: 'Anda bisa lihat progresnya.' }, en: { title: 'Build', text: 'You can see the progress.' } },
+  { id: { title: 'Rilis', text: 'Kami luncurkan dan tetap membantu.' }, en: { title: 'Launch', text: 'We go live and keep helping.' } },
 ]
 
 export const projects = [
@@ -47,22 +47,22 @@ export const projects = [
     title: 'Nomiko',
     image: '/previews/nomiko.jpg',
     url: 'https://nomiko-web.vercel.app',
-    id: { kind: 'Website brand produk (contoh desain)', text: 'Website brand untuk produk makanan anak, lengkap dengan halaman produk dan cerita brand.' },
-    en: { kind: 'Product brand website (design example)', text: 'Brand website for a kids food product, with product pages and a brand story.' },
+    id: { kind: 'Website brand produk (contoh desain)', text: 'Website brand makanan anak dengan halaman produk.' },
+    en: { kind: 'Product brand website (design example)', text: 'Brand website for a kids food product, with product pages.' },
   },
   {
     title: 'KHN',
     image: '/previews/khn.jpg',
     url: 'https://khn-web.vercel.app',
-    id: { kind: 'Website asosiasi profesi (contoh desain)', text: 'Website asosiasi dengan profil, kegiatan, pustaka, toko, dan data anggota.' },
-    en: { kind: 'Professional association website (design example)', text: 'Association website with profile, activities, library, shop, and member data.' },
+    id: { kind: 'Website asosiasi profesi (contoh desain)', text: 'Website asosiasi dengan kegiatan, pustaka, toko, dan data anggota.' },
+    en: { kind: 'Professional association website (design example)', text: 'Association website with activities, library, shop, and member data.' },
   },
   {
     title: 'Lumenify',
     image: '/previews/lumenify.jpg',
     url: 'https://lumenify.id',
-    id: { kind: 'Website portofolio dan tim', text: 'Website profesional untuk menampilkan portofolio dan tim.' },
-    en: { kind: 'Portfolio and team website', text: 'Professional website to show a portfolio and team.' },
+    id: { kind: 'Website portofolio dan tim', text: 'Website portofolio dan tim.' },
+    en: { kind: 'Portfolio and team website', text: 'Website for a portfolio and team.' },
   },
   {
     title: 'Farrel Alfarabi Saleh',
@@ -75,8 +75,8 @@ export const projects = [
     title: 'Farrel Alfarabi (Creative Developer)',
     image: '/previews/farrelcreative.jpg',
     url: 'https://farrelportfolio.netlify.app',
-    id: { kind: 'Website portofolio dengan animasi', text: 'Portofolio dengan adegan WebGL, grafis real-time, dan studi kasus.' },
-    en: { kind: 'Portfolio website with animation', text: 'Portfolio with WebGL scenes, real-time graphics, and case studies.' },
+    id: { kind: 'Website portofolio dengan animasi', text: 'Portofolio dengan animasi WebGL dan studi kasus.' },
+    en: { kind: 'Portfolio website with animation', text: 'Portfolio with WebGL animation and case studies.' },
   },
   {
     title: 'Nabila Siregar',
@@ -103,14 +103,14 @@ export const projects = [
     title: 'Zonein',
     image: '/previews/zonein.jpg',
     url: 'https://zonein-preview.vercel.app',
-    id: { kind: 'Aplikasi sales lapangan (pratinjau desain)', text: 'Absensi dengan selfie dan GPS, kunjungan toko, dan cek rak dengan AI. Ada tampilan ponsel dan dasbor manajer.' },
-    en: { kind: 'Field sales app (design preview)', text: 'Selfie and GPS check-in, store visits, and AI shelf checks. Includes a phone view and a manager dashboard.' },
+    id: { kind: 'Aplikasi sales lapangan (pratinjau desain)', text: 'Absensi selfie dan GPS, kunjungan toko, cek rak dengan AI, dan dasbor manajer.' },
+    en: { kind: 'Field sales app (design preview)', text: 'Selfie and GPS check-in, store visits, AI shelf checks, and a manager dashboard.' },
   },
   {
     title: 'Lingkaran',
     image: '/previews/lingkaran.jpg',
     url: 'https://lingkaran-preview.vercel.app',
-    id: { kind: 'Aplikasi jejaring alumni (pratinjau desain)', text: 'Direktori alumni, lowongan, usaha dan produk alumni, permintaan kontak, dan alat admin. Tur 117 layar desain terbaru dengan data contoh.' },
-    en: { kind: 'Alumni network app (design preview)', text: 'Alumni directory, job posts, alumni businesses and products, contact requests, and admin tools. A tour of 117 latest design screens with sample data.' },
+    id: { kind: 'Aplikasi jejaring alumni (pratinjau desain)', text: 'Direktori alumni, lowongan, usaha alumni, permintaan kontak, dan alat admin.' },
+    en: { kind: 'Alumni network app (design preview)', text: 'Alumni directory, job posts, alumni businesses, contact requests, and admin tools.' },
   },
 ]

@@ -15,30 +15,30 @@ var TX = {
     back: "Kembali", start: "Mulai", next: "Lanjut", skip: "Lewati", send: "Kirim", sending: "Mengirim...",
     stepOf: function (n) { return n + " dari 8" }, whyLabel: "Kenapa kami tanya ini?",
     wTitle: "Ceritakan kebutuhan Anda",
-    wSub: "Ini formulir singkat untuk mengenalkan usaha dan masalah Anda ke tim Bigma. Dari jawaban Anda, kami menyiapkan saran awal software yang cocok, lalu membalas lewat WhatsApp.",
-    wPts: ["Sekitar 3 menit, 8 pertanyaan singkat", "Cukup ketuk pilihan. Tidak perlu istilah teknis, login, atau pasang aplikasi", "Belum yakin mau apa? Kami tunjukkan contoh idenya", "Setelah dikirim, kami baca dan balas lewat WhatsApp, tanpa kewajiban"],
-    s1: "Usaha Anda di bidang apa?", s1why: "Agar kami tahu contoh dan fitur yang relevan dengan bidang Anda.", s1sub: "Pilih yang paling dekat.",
+    wSub: "Jawab beberapa pertanyaan singkat. Kami siapkan saran awal software yang cocok, lalu membalas lewat WhatsApp.",
+    wPts: ["Sekitar 3 menit, 8 pertanyaan", "Cukup ketuk pilihan, tanpa login", "Dibalas lewat WhatsApp, tanpa kewajiban"],
+    s1: "Usaha Anda di bidang apa?", s1why: "", s1sub: "Pilih yang paling dekat.",
     usahaLbl: "Nama usaha (boleh dikosongkan)", usahaPh: "Contoh: Toko Maju Jaya",
-    s2: "Apa yang paling merepotkan sekarang?", s2why: "Ini inti masalah yang ingin kami bantu selesaikan.", s2sub: "Boleh pilih lebih dari satu.",
-    s3: "Kalau berhasil, apa yang Anda harapkan?", s3why: "Supaya solusi yang kami sarankan mengejar hasil yang Anda mau, bukan sekadar menambah fitur.", s3sub: "Boleh pilih lebih dari satu.",
-    s4: "Mungkin ini cocok untuk Anda", s4why: "Hanya gambaran awal supaya lebih mudah membayangkan. Tidak ada jawaban yang salah dan langkah ini boleh dilewati.", s4sub: "Ketuk yang menarik.",
-    s5a: "Siapa yang akan memakainya?", s5awhy: "Jumlah dan jenis pengguna memengaruhi ukuran dan biaya sistem.",
-    s5b: "Lebih enak dipakai di mana?", s5bwhy: "Menentukan apakah perlu aplikasi HP, web di komputer, atau keduanya.",
-    s6: "Kapan Anda ingin mulai?", s6why: "Untuk mengatur jadwal kerja dan menyiapkan rencana yang realistis.",
-    s7: "Kira-kira dana yang disiapkan?", s7why: "Hanya untuk menyesuaikan saran dengan kemampuan Anda. Ini bukan harga final dan tidak mengikat. Tidak tahu juga tidak apa-apa.",
-    s8: "Terakhir, agar kami bisa membalas", s8why: "Nomor WhatsApp dipakai hanya untuk membalas jawaban Anda.",
+    s2: "Apa yang paling merepotkan sekarang?", s2why: "", s2sub: "Boleh pilih lebih dari satu.",
+    s3: "Kalau berhasil, apa yang Anda harapkan?", s3why: "", s3sub: "Boleh pilih lebih dari satu.",
+    s4: "Mungkin ini cocok untuk Anda", s4why: "Hanya gambaran awal. Langkah ini boleh dilewati.", s4sub: "Ketuk yang menarik.",
+    s5a: "Siapa yang akan memakainya?", s5awhy: "",
+    s5b: "Lebih enak dipakai di mana?", s5bwhy: "",
+    s6: "Kapan Anda ingin mulai?", s6why: "",
+    s7: "Kira-kira dana yang disiapkan?", s7why: "Hanya untuk menyesuaikan saran. Bukan harga final dan tidak mengikat.",
+    s8: "Terakhir, agar kami bisa membalas", s8why: "Nomor WhatsApp hanya dipakai untuk membalas Anda.",
     nama: "Nama Anda", namaPh: "Nama", wa: "Nomor WhatsApp", cat: "Ada hal lain yang ingin disampaikan? (boleh kosong)", catPh: "Contoh: kami punya 3 cabang",
-    consent: "Saya setuju jawaban dan nomor WhatsApp saya dikirim dan dicatat oleh Bigma untuk menyiapkan penawaran dan menghubungi saya. Data tidak dibagikan ke pihak lain.",
+    consent: "Saya setuju jawaban dan nomor WhatsApp saya dicatat Bigma untuk menyiapkan penawaran dan menghubungi saya. Data tidak dibagikan ke pihak lain.",
     err: "Isi nama, nomor WhatsApp, dan centang persetujuan dulu ya.",
     thanks: function (n) { return "Terima kasih, " + n + "!" },
-    okSub: "Jawaban Anda sudah kami terima. Kami akan menghubungi Anda lewat WhatsApp. Mau lebih cepat? Kirim ringkasan ini juga lewat WhatsApp.",
-    failSub: "Jawaban Anda belum terkirim otomatis. Tidak apa-apa, kirim ringkasan ini lewat WhatsApp dan kami balas dengan saran dan estimasi.",
-    reco: "Saran awal kami", recoHint: "Ini baru perkiraan. Detailnya kita bahas bersama.",
+    okSub: "Jawaban Anda sudah kami terima. Kami akan menghubungi Anda lewat WhatsApp. Mau lebih cepat? Kirim ringkasan ini lewat WhatsApp.",
+    failSub: "Jawaban Anda belum terkirim otomatis. Kirim ringkasan ini lewat WhatsApp dan kami balas dengan saran dan estimasi.",
+    reco: "Saran awal kami", recoHint: "Ini baru perkiraan.",
     rUsaha: "Usaha", rMasalah: "Masalah", rTujuan: "Tujuan", rIde: "Ide yang menarik", rPD: "Pengguna dan perangkat", rWD: "Waktu dan dana",
     waBtn: "Kirim lewat WhatsApp", copy: "Salin ringkasan", copied: "Tersalin ✓", copyFail: "Tidak bisa menyalin", copyHold: "Tekan lama teks lalu salin",
     home: "Kembali ke beranda Bigma",
-    okHint: "Jawaban Anda dikirim ke Bigma hanya untuk menyiapkan penawaran.",
-    failHint: "Tidak ada data yang terkirim ke kami. Data terkirim hanya saat Anda menekan tombol WhatsApp.",
+    okHint: "",
+    failHint: "Data baru terkirim saat Anda menekan tombol WhatsApp.",
     noscript: "Halaman ini perlu JavaScript. Silakan chat kami di WhatsApp 081536096663.",
     greet: "Halo Bigma, saya mengisi form kebutuhan di bigma.id. Ringkasannya:"
   },
@@ -47,30 +47,30 @@ var TX = {
     back: "Back", start: "Start", next: "Next", skip: "Skip", send: "Send", sending: "Sending...",
     stepOf: function (n) { return n + " of 8" }, whyLabel: "Why do we ask?",
     wTitle: "Tell us what you need",
-    wSub: "This is a short form to introduce your business and your problem to the Bigma team. From your answers we prepare a first suggestion of software that fits, then reply on WhatsApp.",
-    wPts: ["About 3 minutes, 8 short questions", "Just tap the options. No technical terms, login, or app to install", "Not sure what you want? We will show example ideas", "After you send it, we read it and reply on WhatsApp, with no obligation"],
-    s1: "What field is your business in?", s1why: "So we know which examples and features are relevant to your field.", s1sub: "Pick the closest one.",
+    wSub: "Answer a few short questions. We prepare a first suggestion of software that fits, then reply on WhatsApp.",
+    wPts: ["About 3 minutes, 8 questions", "Just tap the options, no login", "We reply on WhatsApp, with no obligation"],
+    s1: "What field is your business in?", s1why: "", s1sub: "Pick the closest one.",
     usahaLbl: "Business name (optional)", usahaPh: "Example: Maju Jaya Store",
-    s2: "What is the most troublesome part right now?", s2why: "This is the core problem we want to help solve.", s2sub: "You can pick more than one.",
-    s3: "If it works, what do you hope for?", s3why: "So the solution we suggest aims at the result you want, not just more features.", s3sub: "You can pick more than one.",
-    s4: "These might suit you", s4why: "Only a first picture to make it easier to imagine. There are no wrong answers and you can skip this step.", s4sub: "Tap the ones that interest you.",
-    s5a: "Who will use it?", s5awhy: "The number and type of users affect the size and cost of the system.",
-    s5b: "Where would it be easiest to use?", s5bwhy: "Decides whether you need a phone app, a web app on a computer, or both.",
-    s6: "When do you want to start?", s6why: "To plan our schedule and prepare a realistic plan.",
-    s7: "Roughly what budget do you have in mind?", s7why: "Only to match our suggestion to what you can afford. This is not a final price and is not binding. Not knowing is fine too.",
-    s8: "Last, so we can reply to you", s8why: "Your WhatsApp number is used only to reply to your answers.",
+    s2: "What is the most troublesome part right now?", s2why: "", s2sub: "You can pick more than one.",
+    s3: "If it works, what do you hope for?", s3why: "", s3sub: "You can pick more than one.",
+    s4: "These might suit you", s4why: "Only a first picture. You can skip this step.", s4sub: "Tap the ones that interest you.",
+    s5a: "Who will use it?", s5awhy: "",
+    s5b: "Where would it be easiest to use?", s5bwhy: "",
+    s6: "When do you want to start?", s6why: "",
+    s7: "Roughly what budget do you have in mind?", s7why: "Only to match our suggestion. Not a final price and not binding.",
+    s8: "Last, so we can reply to you", s8why: "Your WhatsApp number is only used to reply to you.",
     nama: "Your name", namaPh: "Name", wa: "WhatsApp number", cat: "Anything else you would like to tell us? (optional)", catPh: "Example: we have 3 branches",
-    consent: "I agree that my answers and WhatsApp number are sent to and recorded by Bigma to prepare an offer and contact me. The data is not shared with anyone else.",
+    consent: "I agree that Bigma records my answers and WhatsApp number to prepare an offer and contact me. The data is not shared with anyone else.",
     err: "Please fill in your name and WhatsApp number, and tick the consent box.",
     thanks: function (n) { return "Thank you, " + n + "!" },
-    okSub: "We have received your answers. We will contact you on WhatsApp. Want it faster? Send this summary on WhatsApp too.",
-    failSub: "Your answers were not sent automatically. That is fine, send this summary on WhatsApp and we will reply with a suggestion and an estimate.",
-    reco: "Our first suggestion", recoHint: "This is only a rough idea. We will go through the details together.",
+    okSub: "We have received your answers. We will contact you on WhatsApp. Want it faster? Send this summary on WhatsApp.",
+    failSub: "Your answers were not sent automatically. Send this summary on WhatsApp and we will reply with a suggestion and an estimate.",
+    reco: "Our first suggestion", recoHint: "This is only a rough idea.",
     rUsaha: "Business", rMasalah: "Problem", rTujuan: "Goal", rIde: "Ideas of interest", rPD: "Users and device", rWD: "Timing and budget",
     waBtn: "Send via WhatsApp", copy: "Copy summary", copied: "Copied ✓", copyFail: "Could not copy", copyHold: "Long press the text, then copy",
     home: "Back to Bigma home page",
-    okHint: "Your answers are sent to Bigma only to prepare an offer.",
-    failHint: "No data was sent to us. Data is sent only when you press the WhatsApp button.",
+    okHint: "",
+    failHint: "Data is only sent when you press the WhatsApp button.",
     noscript: "This page needs JavaScript. Please chat with us on WhatsApp 081536096663.",
     greet: "Hello Bigma, I filled in the needs form on bigma.id. Here is the summary:"
   }
@@ -131,7 +131,7 @@ var app = document.getElementById("app"), nextB = document.getElementById("next"
 function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c] }) }
 function idLbl(list, k) { for (var i = 0; i < list.length; i++) if (list[i].k === k) return list[i].id[0]; return "" }
 function lbl(list, k) { for (var i = 0; i < list.length; i++) if (list[i].k === k) return list[i][lang][0]; return "" }
-function why(txt) { return '<p class="why"><b>' + T().whyLabel + '</b> ' + txt + '</p>' }
+function why(txt) { if (!txt) return ""; return '<p class="why"><b>' + T().whyLabel + '</b> ' + txt + '</p>' }
 function cards(list, key, multi) {
   return '<div class="grid">' + list.map(function (o) {
     var sel = multi ? S[key].indexOf(o.k) > -1 : S[key] === o.k, x = o[lang];
@@ -217,7 +217,7 @@ function render() {
   }
   if (id === "hasil") {
     var r = reco(), txt = summaryText();
-    h = '<div style="text-align:center;font-size:40px">🎉</div><h2 style="text-align:center">' + t.thanks(esc(S.nama || "")) + '</h2><p class="sub" style="text-align:center">' + (saved ? t.okSub : t.failSub) + '</p><div class="reco"><b>' + t.reco + '</b>' + r.map(function (x) { return '<span class="tag">' + recoShown(x) + '</span>' }).join("") + '<div class="hint">' + t.recoHint + '</div></div><dl class="sum"><dt>' + t.rUsaha + '</dt><dd>' + esc((S.usaha || "-") + " (" + lbl(IND, S.ind) + ")") + '</dd><dt>' + t.rMasalah + '</dt><dd>' + esc(S.pain.map(function (k) { return lbl(PAIN, k) }).join(", ")) + '</dd><dt>' + t.rTujuan + '</dt><dd>' + esc(S.goal.map(function (k) { return lbl(GOAL, k) }).join(", ")) + '</dd><dt>' + t.rIde + '</dt><dd>' + esc(S.ideas.map(ideaShown).join("; ") || "-") + '</dd><dt>' + t.rPD + '</dt><dd>' + esc(optLabel(USERS, S.users) + " | " + optLabel(DEV, S.dev)) + '</dd><dt>' + t.rWD + '</dt><dd>' + esc(optLabel(TIME, S.time) + " | " + optLabel(BUDG, S.budget)) + '</dd></dl><a class="btn wa" id="wal" href="https://wa.me/' + WA + '?text=' + encodeURIComponent(txt) + '" target="_blank" rel="noopener">' + t.waBtn + '</a><button class="btn c" id="copy" type="button">' + t.copy + '</button><a class="btn home" href="/">' + t.home + '</a><div class="hint" style="text-align:center">' + (saved ? t.okHint : t.failHint) + '</div><p class="foot">Bigma, Jakarta<br>businessbigma@gmail.com · WhatsApp 081536096663</p>'
+    h = '<div style="text-align:center;font-size:40px">🎉</div><h2 style="text-align:center">' + t.thanks(esc(S.nama || "")) + '</h2><p class="sub" style="text-align:center">' + (saved ? t.okSub : t.failSub) + '</p><div class="reco"><b>' + t.reco + '</b>' + r.map(function (x) { return '<span class="tag">' + recoShown(x) + '</span>' }).join("") + '<div class="hint">' + t.recoHint + '</div></div><dl class="sum"><dt>' + t.rUsaha + '</dt><dd>' + esc((S.usaha || "-") + " (" + lbl(IND, S.ind) + ")") + '</dd><dt>' + t.rMasalah + '</dt><dd>' + esc(S.pain.map(function (k) { return lbl(PAIN, k) }).join(", ")) + '</dd><dt>' + t.rTujuan + '</dt><dd>' + esc(S.goal.map(function (k) { return lbl(GOAL, k) }).join(", ")) + '</dd><dt>' + t.rIde + '</dt><dd>' + esc(S.ideas.map(ideaShown).join("; ") || "-") + '</dd><dt>' + t.rPD + '</dt><dd>' + esc(optLabel(USERS, S.users) + " | " + optLabel(DEV, S.dev)) + '</dd><dt>' + t.rWD + '</dt><dd>' + esc(optLabel(TIME, S.time) + " | " + optLabel(BUDG, S.budget)) + '</dd></dl><a class="btn wa" id="wal" href="https://wa.me/' + WA + '?text=' + encodeURIComponent(txt) + '" target="_blank" rel="noopener">' + t.waBtn + '</a><button class="btn c" id="copy" type="button">' + t.copy + '</button><a class="btn home" href="/">' + t.home + '</a>' + (saved ? '' : '<div class="hint" style="text-align:center">' + t.failHint + '</div>') + '<p class="foot">Bigma, Jakarta<br>businessbigma@gmail.com · WhatsApp 081536096663</p>'
   }
   app.innerHTML = '<section class="step on">' + h + '</section>';
   window.scrollTo(0, 0);
