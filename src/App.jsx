@@ -89,13 +89,11 @@ export default function App() {
         <section className="hero">
           <div className="container hero-grid">
             <div className="hero-copy">
-              <p className="eyebrow">{t.hero.eyebrow}</p>
               <h1>{t.hero.title}</h1>
               <p className="lead">{t.hero.intro}</p>
               <div className="actions">
                 <a className="btn" href={waHref('website', lang)} onClick={whatsappClick('hero')} target="_blank" rel="noreferrer">{t.hero.whatsapp}</a>
                 <a className="btn btn-ghost" href="#kebutuhan">{t.hero.needs}</a>
-                <a className="btn btn-ghost" href="#portofolio">{t.hero.work}</a>
               </div>
             </div>
             <div className="hero-art" aria-hidden="true">
@@ -114,7 +112,6 @@ export default function App() {
             <div className="head">
               <p className="eyebrow dark">{t.services.eyebrow}</p>
               <h2>{t.services.title}</h2>
-              <p className="sub">{t.services.sub}</p>
             </div>
             <div className="svc-grid">
               {services.map((s) => (
@@ -132,7 +129,6 @@ export default function App() {
             <div className="head">
               <p className="eyebrow dark">{t.work.eyebrow}</p>
               <h2>{t.work.title}</h2>
-              <p className="sub">{t.work.sub}</p>
             </div>
             <div className="work-grid">
               {projects.map((p) => (
@@ -190,23 +186,8 @@ export default function App() {
               <h2>{t.needs.title}</h2>
               <p className="sub">{t.needs.sub}</p>
             </div>
-            <div className="needs-grid">
-              {t.needs.cards.map((c) => (
-                <div className="needs-card" key={c.title}>
-                  <h3>{c.title}</h3>
-                  <p>{c.text}</p>
-                </div>
-              ))}
-            </div>
             <div className="needs-flow">
-              <h3>{t.needs.stepsTitle}</h3>
-              <ol>
-                {t.needs.steps.map((x, i) => (
-                  <li key={i}><span className="num">{i + 1}</span><span>{x}</span></li>
-                ))}
-              </ol>
               <a className="btn needs-cta" href="/kebutuhan/">{t.needs.cta}</a>
-              <p className="needs-note">{t.needs.note}</p>
             </div>
           </div>
         </section>
@@ -214,12 +195,10 @@ export default function App() {
           <div className="container cta-inner">
             <div>
               <h2>{t.contact.title}</h2>
-              <p>{t.contact.sub}</p>
             </div>
             <div className="cta-side">
               <div className="actions">
                 <a className="btn btn-light" href={waHref('website', lang)} onClick={whatsappClick('contact_button')} target="_blank" rel="noreferrer">{t.contact.whatsapp}</a>
-                <a className="btn btn-ghost" href={`mailto:${site.email}`}>{t.contact.email}</a>
               </div>
               <ul className="contact">
                 <li>Email: <a href={`mailto:${site.email}`}>{site.email}</a></li>
