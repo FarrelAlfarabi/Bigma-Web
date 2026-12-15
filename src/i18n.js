@@ -24,7 +24,7 @@ export const ui = {
     about: {
       eyebrow: 'Tentang Bigma',
       title: 'Hasil yang jelas dan bisa dipakai',
-      text: (city) => `Bigma adalah perusahaan software dari ${city}.`,
+      text: (city) => `Bigma adalah perusahaan software dari ${city}. Kami membuat software yang benar-benar dipakai, bukan sekadar tampilan.`,
     },
     contact: { title: 'Punya proyek? Ceritakan kebutuhan Anda.', whatsapp: 'Chat WhatsApp', location: 'Lokasi' },
     floatLabel: 'Chat WhatsApp',
@@ -54,7 +54,7 @@ export const ui = {
     about: {
       eyebrow: 'About Bigma',
       title: 'Clear results that you can use',
-      text: (city) => `Bigma is a software company from ${city}.`,
+      text: (city) => `Bigma is a software company from ${city}. We build software people actually use, not just something that looks good.`,
     },
     contact: { title: 'Have a project? Tell us what you need.', whatsapp: 'Chat on WhatsApp', location: 'Location' },
     floatLabel: 'Chat on WhatsApp',

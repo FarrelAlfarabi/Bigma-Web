@@ -61,8 +61,8 @@ export const projects = [
     title: 'Lumenify',
     image: '/previews/lumenify.jpg',
     url: 'https://lumenify.id',
-    id: { kind: 'Website portofolio dan tim', text: 'Website portofolio dan tim.' },
-    en: { kind: 'Portfolio and team website', text: 'Website for a portfolio and team.' },
+    id: { kind: 'Website portofolio dan tim', text: 'Menampilkan karya dan profil tim.' },
+    en: { kind: 'Portfolio and team website', text: 'Shows the work and team profiles.' },
   },
   {
     title: 'Farrel Alfarabi Saleh',
